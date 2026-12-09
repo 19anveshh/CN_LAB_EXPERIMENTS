@@ -206,3 +206,68 @@ Ran 3 tests in 0.094s
 
 OK
 ```
+
+---
+
+## Experiment 3: UDP Connectionless Client-Server Application (UDP Sockets)
+
+**Aim:** Develop a connectionless client-server application using UDP sockets (`AF_INET`, `SOCK_DGRAM`) to exchange datagram messages between clients and servers, simulating applications such as online gaming or real-time communication.
+
+### Features Implemented
+- **[udp_server.py](udp_server.py):**
+  - Connectionless UDP server bound to `127.0.0.1:12345` by default (`--host`, `--port` configurable) using `socket.SOCK_DGRAM`, `recvfrom()`, and `sendto()`.
+  - Decodes UTF-8 datagrams via `process_datagram()`, logs each message and sender address, handles timeouts and socket errors cleanly, and shuts down gracefully on `Ctrl+C`.
+- **[udp_client.py](udp_client.py):**
+  - Interactive UDP prompt loop (`python udp_client.py`) and one-shot CLI mode (`python udp_client.py --message "Hello Server"`).
+  - Exits cleanly on `exit`/`quit` and handles `TimeoutError`, `ConnectionResetError`, and `OSError` cleanly.
+- **[test_udp.py](test_udp.py):**
+  - Automated `unittest` suite covering datagram processing, empty-input rejection, and live end-to-end UDP datagram exchange.
+
+### How to Run
+```bash
+# Terminal 1 — Start the UDP server (defaults to 127.0.0.1:12345)
+python udp_server.py
+
+# Terminal 2 — Run interactive UDP client
+python udp_client.py
+
+# Or send a single message directly
+python udp_client.py --message "Hello Server"
+
+# Run automated tests
+python -m unittest -v test_udp.py
+```
+
+### Verified Outputs
+
+#### Server Output
+```text
+UDP Server is running...
+Waiting for client messages on 127.0.0.1:12345 (Ctrl+C to stop)...
+Client: Hello Server
+Client Address: ('127.0.0.1', 52375)
+Client: Player 1 moved to position 10, 20
+Client Address: ('127.0.0.1', 52375)
+```
+
+#### Client Output
+```text
+UDP Client Started (target: 127.0.0.1:12345)
+Enter message (exit to quit): Hello Server
+Server Response: Message received by UDP Server
+Enter message (exit to quit): Player 1 moved to position 10, 20
+Server Response: Message received by UDP Server
+Enter message (exit to quit): exit
+```
+
+#### Test Run (`python -m unittest -v test_udp.py`)
+```text
+test_end_to_end_udp_exchange (test_udp.UdpClientServerTests.test_end_to_end_udp_exchange) ... ok
+test_process_datagram (test_udp.UdpClientServerTests.test_process_datagram) ... ok
+test_send_message_rejects_empty (test_udp.UdpClientServerTests.test_send_message_rejects_empty) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.006s
+
+OK
+```
