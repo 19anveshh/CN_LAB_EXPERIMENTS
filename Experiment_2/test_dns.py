@@ -1,7 +1,11 @@
 """Unit and live socket tests for the DNS Client-Server application."""
 
+import sys
 import threading
 import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import dns_client
 import dns_server

@@ -1,7 +1,11 @@
 """Unit and live socket tests for the Experiment 3 UDP Client-Server app."""
 
+import sys
 import threading
 import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import udp_client
 import udp_server
