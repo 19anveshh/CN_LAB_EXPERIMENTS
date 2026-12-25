@@ -24,6 +24,7 @@ python -m unittest -v test_udp.py
 ## Verified Outputs
 
 ### Server Output
+![UDP Server Output](screenshots/01_server_output.png)
 ```text
 UDP Server is running...
 Waiting for client messages on 127.0.0.1:12345 (Ctrl+C to stop)...
@@ -34,6 +35,7 @@ Client Address: ('127.0.0.1', 52375)
 ```
 
 ### Client Output
+![UDP Client Output](screenshots/02_client_output.png)
 ```text
 UDP Client Started (target: 127.0.0.1:12345)
 Enter message (exit to quit): Hello Server

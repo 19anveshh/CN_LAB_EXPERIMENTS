@@ -9,6 +9,7 @@
 ## Command Outputs
 
 ### 1. `ipconfig`
+![ipconfig output](screenshots/01_ipconfig.png)
 ```text
 Windows IP Configuration
 
@@ -32,6 +33,7 @@ Wireless LAN adapter Wi-Fi:
 ```
 
 ### 2. `ipconfig /all`
+![ipconfig /all output](screenshots/02_ipconfig_all.png)
 ```text
 Windows IP Configuration
 
@@ -58,6 +60,7 @@ Wireless LAN adapter Wi-Fi:
 ```
 
 ### 3. `ping 127.0.0.1` (Loopback Test)
+![ping 127.0.0.1 output](screenshots/03_ping_127_0_0_1.png)
 ```text
 Pinging 127.0.0.1 with 32 bytes of data:
 Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
@@ -72,6 +75,7 @@ Approximate round trip times in milli-seconds:
 ```
 
 ### 4. `ping 10.107.245.76` (Default Gateway)
+![ping default gateway output](screenshots/04_ping_gateway.png)
 ```text
 Pinging 10.107.245.76 with 32 bytes of data:
 Reply from 10.107.245.76: bytes=32 time=45ms TTL=64
@@ -86,6 +90,7 @@ Approximate round trip times in milli-seconds:
 ```
 
 ### 5. `ping 8.8.8.8` (External Connectivity)
+![ping 8.8.8.8 output](screenshots/05_ping_8_8_8_8.png)
 ```text
 Pinging 8.8.8.8 with 32 bytes of data:
 Reply from 8.8.8.8: bytes=32 time=34ms TTL=113
@@ -100,6 +105,7 @@ Approximate round trip times in milli-seconds:
 ```
 
 ### 6. `nslookup google.com`
+![nslookup google.com output](screenshots/06_nslookup.png)
 ```text
 Server:  UnKnown
 Address:  10.107.245.76
@@ -110,6 +116,7 @@ Addresses:  2404:6800:4007:80f::200e
 ```
 
 ### 7. `tracert -h 6 -w 1000 8.8.8.8`
+![tracert output](screenshots/07_tracert.png)
 ```text
 Tracing route to dns.google [8.8.8.8]
 over a maximum of 6 hops:
@@ -125,6 +132,7 @@ Trace complete.
 ```
 
 ### 8. `getmac`
+![getmac output](screenshots/08_getmac.png)
 ```text
 Physical Address    Transport Name
 =================== ==========================================================

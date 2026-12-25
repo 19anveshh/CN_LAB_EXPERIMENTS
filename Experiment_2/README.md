@@ -24,6 +24,7 @@ python -m unittest -v test_dns.py
 ## Verified Outputs
 
 ### Server Output
+![DNS Server Output](screenshots/01_server_output.png)
 ```text
 DNS Server listening on 127.0.0.1:5056 (Ctrl+C to stop)
 [+] Client connected: 127.0.0.1:64163
@@ -33,6 +34,7 @@ DNS Server listening on 127.0.0.1:5056 (Ctrl+C to stop)
 ```
 
 ### Client Output
+![DNS Client Output](screenshots/02_client_output.png)
 ```text
 Connected to DNS Server at 127.0.0.1:5056
 

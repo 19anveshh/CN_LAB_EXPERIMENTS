@@ -28,6 +28,7 @@ python -m unittest -v test_tcp.py
 ## Verified Outputs
 
 ### Server Output
+![TCP File Server Output](screenshots/01_server_output.png)
 ```text
 TCP File Server listening on port 5057 (0.0.0.0, Ctrl+C to stop)...
 Connected by: ('127.0.0.1', 63836)
@@ -35,6 +36,7 @@ Received sample.txt (1250 bytes)
 ```
 
 ### Client Output
+![TCP File Client Output](screenshots/02_client_output.png)
 ```text
 Enter the full path of the file to send: sample.txt
 Connected to TCP server.
