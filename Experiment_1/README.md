@@ -4,6 +4,23 @@
 
 > Note: Sensitive identifiers (host name, physical MAC addresses, DHCPv6 DUID, interface GUIDs, and public IPv6 interface prefixes) have been redacted from the captured Windows command outputs below.
 
+## Files
+- **[network_commands.bat](network_commands.bat):** Windows batch script containing all 8 diagnostic commands from the lab document.
+
+## Code (Commands)
+```text
+ipconfig
+ipconfig /all
+ping 127.0.0.1
+ping 192.168.1.1
+ping 8.8.8.8
+nslookup google.com
+tracert google.com
+getmac
+```
+
+*(Replace `192.168.1.1` with your own Default Gateway from `ipconfig` — in the captured outputs below, the gateway was `10.107.245.76` and `tracert` used `-h 6 -w 1000 8.8.8.8`.)*
+
 ---
 
 ## Command Outputs
