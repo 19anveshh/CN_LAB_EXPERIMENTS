@@ -18,7 +18,8 @@ CN_LAB_EXPERIMENTS/
 ├── Experiment_1/   # Network Hardware & Windows Troubleshooting
 ├── Experiment_2/   # DNS Client-Server Application (TCP Sockets)
 ├── Experiment_3/   # Connectionless Messaging Application (UDP Sockets)
-└── Experiment_4/   # TCP File Transfer Application (TCP Sockets)
+├── Experiment_4/   # TCP File Transfer Application (TCP Sockets)
+└── Experiment_5/   # Echo & Two-Way Chat Application (TCP Sockets)
 ```
 
 Each experiment folder contains:
@@ -51,6 +52,7 @@ python -m unittest -v test_tcp.py
 | **[Experiment_2](Experiment_2/README.md)** | DNS Client-Server Application (TCP Sockets) | [dns_server.py](Experiment_2/dns_server.py), [dns_client.py](Experiment_2/dns_client.py), [test_dns.py](Experiment_2/test_dns.py) |
 | **[Experiment_3](Experiment_3/README.md)** | Connectionless Messaging Application (UDP Sockets) | [udp_server.py](Experiment_3/udp_server.py), [udp_client.py](Experiment_3/udp_client.py), [test_udp.py](Experiment_3/test_udp.py) |
 | **[Experiment_4](Experiment_4/README.md)** | TCP File Transfer Application (TCP Sockets) | [tcp_server.py](Experiment_4/tcp_server.py), [tcp_client.py](Experiment_4/tcp_client.py), [test_tcp.py](Experiment_4/test_tcp.py) |
+| **[Experiment_5](Experiment_5/README.md)** | Echo & Two-Way Chat Application (TCP Sockets) | [echo_server.py](Experiment_5/echo_server.py), [echo_client.py](Experiment_5/echo_client.py), [chat_server.py](Experiment_5/chat_server.py), [chat_client.py](Experiment_5/chat_client.py), [test_echo_chat.py](Experiment_5/test_echo_chat.py) |
 
 ## License
 
